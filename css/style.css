@@ -78,6 +78,7 @@ a {
 nav ul {
     display: flex;
     gap: 1rem;
+    padding: 0;
 }
 
 nav a {
@@ -329,7 +330,7 @@ aside {
 /* Rotapé */
 
 footer {
-    height: 160px;
+    height: 200px;
     background-color: #49372D;
     align-content: center;
 }
@@ -384,7 +385,7 @@ footer hr {
     border: none;
     height: 1px;
     background-color: #F7F1E8;
-    margin: 0;
+    margin-bottom: 10px;
 }
 
 /* CARDÁPIOS */
@@ -424,7 +425,7 @@ section.faixa-cardapio {
 
 .filtro-cardapio a {
     border: 1px solid #d3d3d3;
-    color: #232323;
+    color: #232323;font-weight: bold;
     padding: 8px 16px;
     border-radius: 12px;
     font-family: "Montaserrat", sans-serif;
