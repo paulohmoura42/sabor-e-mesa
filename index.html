@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container posicao-header">
+            <div class="logo">
+                <img src="./img/1584e839-c96b-4d3f-8883-4e79e2a62115.png" alt="Logo do site">
+            </div>
+    
+            <nav>
+                <ul>
+                    <li><a class="atual" href="#">Início</a></li>
+                    <li><a href="#cardapio">Cardápios</a></li>
+                    <li><a href="#buffet">Buffet</a></li>
+                    <li><a href="#">Contatos</a></li>
+                </ul>
+            </nav>
+    
+            <div class="carrinho">
+                <a href="#"><i class="fa-solid fa-cart-shopping"></i>Carrinho</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <aside>
+                <h3>Seu momento especial merece um bom sabor.</h3>
+
+                <h1>No Sabor & Mesa, cada detalhe é pensado para proporcionar momentos especiais.</h1>
+
+                <p>Conheça nosso buffet e descubra uma experiência única de sabores, qualidade e acolhimento.</p>
+            </aside>
+
+            <div class="img-hero">
+                <img src="./img/foto-restaurante.jpg" alt="Fachada do restaurante">
+            </div>
+        </section>
+
+        <section id="cardapio">
+
+            <div class="texto-destaque">
+                <h3>Cardápio</h3>
+    
+                <h2>Destaques</h2>
+            </div>
+
+              <div class="carrossel" aria-roledescription="carrossel">
+                <div class="faixa">
+
+                    <!-- SLIDE 1: troque a imagem e o texto pelos seus -->
+                    <div class="slide">
+                    <img src="./img/lasanha.jpg" alt="Lasanha à Bolonhesa">
+                    <div class="texto">
+                        <h3>Mais Vendido</h3>
+
+                        <div class="texto-descricao">
+                            <h2>Lasanha à Bolonhesa</h2>
+    
+                            <p>Massa intercalada com molho bolonhesa, presunto, queijo e molho branco.</p>
+                        </div>
+
+                        <span></span>
+                    </div>
+                    </div>
+
+                    <!-- SLIDE 2 -->
+                    <div class="slide">
+                    <img src="./img/frango-batatas.jpg" alt="Frango assado com batatas">
+                    <div class="texto">
+                        <h3>Novidade</h3>
+
+                        <div class="text0-descricao">
+                            <h2>Frango Assado com Batatas</h2>
+    
+                            <p>Frango bem temperado e assado, acompanhado de batatas douradas.</p>
+                        </div>
+
+                        <span></span>
+                    </div>
+                    </div>
+
+                    <!-- SLIDE 3 -->
+                    <div class="slide">
+                    <img src="./img/escondidinho-carne.jpg" alt="Escondidinho de Carne do Sol">
+                    <div class="texto">
+                        <h3>Promoção</h3>
+
+                        <div class="texto-descricao">
+                            <h2>Escondidinho de Carne do Sol</h2>
+    
+                            <p>Purê cremoso de macaxeira recheado com carne de sol desfiada e queijo.</p>
+                        </div>
+
+                        <span></span>
+                    </div>
+                    </div>
+
+                </div>
+
+                <button class="btn anterior" aria-label="Slide anterior">&#8249;</button>
+                <button class="btn proximo" aria-label="Próximo slide">&#8250;</button>
+                <div class="pontos"></div>
+                </div>
+
+                <div class="btn-buffet">
+                    <a class="botao" href="#">Saiba mais</a>
+                </div>
+
+                <script src="script.js"></script>
+        </section>
+
+        <section id="buffet">
+            <div class="texto-destaque">
+                <h3>Buffets</h3>
+    
+                <h2>Nossas opções</h2>
+            </div>
+
+            <!-- CARD 1 -->
+            <div class="cards">
+                <article class="card">
+                    <div class="card-img">
+                        <img src="./img/buffet-basico.jpg" alt="Buffet básico">
+                    </div>
+
+                    <div class="card-descricao">
+                        <h3>Básico</h3>
+    
+                        <p>Buffet Básico</p>
+                    </div>
+
+                </article>
+
+                <article class="card">
+                    <div class="card-img">
+                        <img src="./img/buffet-especial.jpg" alt="Buffet especial">
+                    </div>
+
+                    <div class="card-descricao">
+                        <h3>especial</h3>
+    
+                        <p>Buffet Especial</p>
+                    </div>
+
+                </article>
+
+                <article class="card">
+                    <div class="card-img">
+                        <img src="./img/buffet-premium.jpg" alt="Buffet premium">
+                    </div>
+
+                    <div class="card-descricao">
+                        <h3>Premium</h3>
+    
+                        <p>Buffet Premium</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="btn-buffet">
+                <a class="botao" href="#">Saiba Mais</a>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <div class="texto-destaque">
+                <h3>Como chegar</h3>
+
+                <h2>Localização</h2>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

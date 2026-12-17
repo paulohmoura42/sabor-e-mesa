@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0%;
+    padding-top: 100px;
+    font-family: "Playfair Display", serif;
+    background-color: #F7F1E8;
+}
+
+.container {
+    margin: 0 auto;
+    width: 90%;
+}
+
+h1 {font-size: 42px}
+
+h2 {font-size: 32px;}
+
+h3 {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #984B35;
+}
+
+p {font-family: "Montserrat", sans-serif;}
+
+hr {
+    margin-bottom: 80px;
+    border: none;
+    height: 1px;
+    background-color: #49372D;
+}
+
+#cardapio,
+#buffet {
+    scroll-margin-top: 110px;
+}
+
+.botao {
+    background-color: #A64B35;
+    color: #F7F1E8;
+    padding: 14px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+}
+
+.botao:hover {
+    background-color: #984B35;
+}
+
+header {
+    background-color: #49372D;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.posicao-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 250px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #F7F1E8;
+}
+
+nav ul {
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    padding-bottom: 4px;
+    border-bottom: solid 2px transparent;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover, a.atual {
+    border-bottom-color: #F7F1E8;
+}
+
+i {
+    color: #F7F1E8;
+}
+
+.carrinho {
+    width: 12.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.carrinho a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #F7F1E8;
+    padding: 4px 12px;
+    border-radius: 8px;
+}
+
+/* MAIN */
+
+section {
+    margin-bottom: 80px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 500px;
+}
+
+aside {
+    width: 500px;
+}
+
+.img-hero {
+    width: 36.25rem;
+    height: 23.75rem;
+}
+
+.img-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+/* CARDÁPIOS */
+
+.texto-destaque h2,
+.texto-destaque h3 {
+    margin: 10px 0;
+}
+
+/* Janela do carrossel: esconde o que está fora */
+.carrossel {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+  background: #D5B89A;
+  border-radius: 6px;
+}
+
+/* Faixa com todos os slides lado a lado */
+.faixa {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+/* Cada slide ocupa 100% da janela e é dividido em 2 metades */
+.slide {
+  flex: 0 0 100%;
+  display: flex;
+  height: 100%;
+}
+
+.slide img {
+  width: 50%;          /* metade da imagem */
+  height: 100%;
+  object-fit: cover;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 1.875rem;
+}
+
+/* Botões anterior / próximo */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: #49372D;
+  color: #F7F1E8;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.btn:hover { background: #984B35; }
+.btn:focus-visible { outline: 3px solid #49372D; outline-offset: 2px; }
+.anterior { left: 12px; }
+.proximo  { right: 12px; }
+
+/* Bolinhas indicadoras */
+.pontos {
+  position: absolute;
+  bottom: 14px;
+  right: 24px;
+  display: flex;
+  gap: 8px;
+}
+.pontos button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.pontos button.ativo { background: #49372D; }
+
+/* BUFFETS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    height: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #D5B89A;
+}
+
+.card-img {
+    height: 70%;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    transition: 0.3s ease;
+    object-fit: cover;
+}
+
+.card-img img:hover {
+    transform: scale(1.1);
+}
+
+.card-descricao {
+    padding: 0 20px;
+}
+
+.card-descricao p {
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.btn-buffet {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
