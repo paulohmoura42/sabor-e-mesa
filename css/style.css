@@ -64,7 +64,6 @@ header {
 
 .logo img {
     width: 250px;
-    cursor: pointer;
 }
 
 ul {
@@ -386,4 +385,126 @@ footer hr {
     height: 1px;
     background-color: #F7F1E8;
     margin: 0;
+}
+
+/* CARDÁPIOS */
+
+.faixa-cardapio {
+    background-color: #D5B89A;
+    height: 160px;
+}
+
+.faixa-cardapio > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.faixa-cardapio > div p {
+    margin-top: 0;
+}
+
+section.faixa-cardapio {
+    margin-bottom: 40px;
+}
+
+.filtro-cardapio {
+    display: flex;
+    height: 40px;
+    margin-bottom: 40px;
+}
+
+.filtro-cardapio ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 0;
+}
+
+.filtro-cardapio a {
+    border: 1px solid #d3d3d3;
+    color: #232323;
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-family: "Montaserrat", sans-serif;
+    background-color: #ffffff;
+}
+
+.filtro-cardapio a:hover, a.selecionado {
+    background-color: #D5B89A;
+    border: 1px solid #232323;
+}
+
+.cardapios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card-cardapio {
+    background-color: #D5B89A;
+    border-radius: 12px;
+    height: 400px;
+    overflow: hidden;
+}
+
+.img-prato {
+    height: 54%;
+    overflow: hidden;
+}
+
+.card-cardapio img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.card-cardapio img:hover {
+    transform: scale(1.1);
+}
+
+.info-prato {
+    padding: 0 20px;
+}
+
+.nome-prato {
+    margin: 8px 0;
+    font-family: "Playfair Display", sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.descricao-prato {
+    margin: 2px;
+    font-size: 14px;
+}
+
+.info-prato span {
+    background-color: #A64B35;
+    color: #F7F1E8;
+    font-family: "Montserrat", sans-serif;
+    padding: 8px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    position: relative;
+    top: 10px;
+}
+
+.info-prato span:hover {
+    background-color: #984B35;
+}
+
+.info-prato div {
+    margin-top: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.valor-prato {
+    font-weight: bold;
+    font-size: 22px;
 }
