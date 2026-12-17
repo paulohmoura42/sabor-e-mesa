@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
-    <header>
-        <div class="container posicao-header">
+    <header id="inicio">
+        <div class="container posicao">
             <div class="logo">
                 <img src="./img/1584e839-c96b-4d3f-8883-4e79e2a62115.png" alt="Logo do site">
             </div>
@@ -17,8 +17,8 @@
             <nav>
                 <ul>
                     <li><a class="atual" href="#">Início</a></li>
-                    <li><a href="#cardapio">Cardápios</a></li>
-                    <li><a href="#buffet">Buffet</a></li>
+                    <li><a href="#">Cardápios</a></li>
+                    <li><a href="#">Buffet</a></li>
                     <li><a href="#">Contatos</a></li>
                 </ul>
             </nav>
@@ -44,7 +44,7 @@
             </div>
         </section>
 
-        <section id="cardapio">
+        <section>
 
             <div class="texto-destaque">
                 <h3>Cardápio</h3>
@@ -117,7 +117,7 @@
                 <script src="script.js"></script>
         </section>
 
-        <section id="buffet">
+        <section>
             <div class="texto-destaque">
                 <h3>Buffets</h3>
     
@@ -178,7 +178,88 @@
 
                 <h2>Localização</h2>
             </div>
+
+            <article class="localizacao">
+                <iframe class="map-localizacao" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7962.835545792091!2d-38.52049761378158!3d-3.71869957872756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c74846ef10cb9b%3A0x552177f0f96cc058!2sPraia%20de%20Iracema%2C%20Fortaleza%20-%20CE!5e0!3m2!1spt-BR!2sbr!4v1797510069381!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                <div class="texto-localizacao">
+                    <h3>Endereço</h3>
+
+                    <h2>Onde estamos</h2>
+
+                    <p>Praia de Iracema</p>
+                </div>
+            </article>
+        </section>
+
+        <hr>
+
+        <section>
+            <article class="sobre-sabor">
+                <img class="img-sobre" src="./img/sobre-nos.jpg" alt="Foto sobre nós">
+                <aside>
+                    <h3>Conheça o Sabor & Mesa</h3>
+        
+                    <h2>Sobre Nós</h2>
+        
+                    <p>Restaurante e buffet para receber e servir diferentes tipos de eventos.</p>
+                    <p>Conheça as opções do cardápio e encontre a que combina com a sua ocasião.</p>
+                    <p>Veja os registros de eventos a seguir.</p>
+                </aside>
+            </article>
+
+            <article>
+                <h3>Eventos</h3>
+
+                <div class="cards">
+                    <div class="card-evento">
+                        <img src="./img/evento-1.jpg" alt="Foto de evento">
+                    </div>
+
+                    <div class="card-evento">
+                        <img class="card-evento" src="./img/evento-2.jpg" alt="Foto de evento">
+                    </div>
+
+                    <div class="card-evento">
+                        <img class="card-evento" src="./img/evento-3.jpg" alt="Foto de evento">
+                    </div>
+                </div>
+            </article>
         </section>
     </main>
+
+    <footer>
+        <div class="container posicao">
+            <img class="logo-footer" src="./img/1584e839-c96b-4d3f-8883-4e79e2a62115.png" alt="logo">
+
+            <div class="navegacao">
+                <p>Navegação</p>
+
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#cardapio">Cardápios</a></li>
+                    <li><a href="#buffet">Buffets</a></li>
+                </ul>
+            </div>
+    
+            <div class="contatos-footer">
+                <p>Contatos</p>
+    
+                <p><i class="fa-solid fa-phone"></i> (85) 99999-9999</p>
+    
+                <p><i class="fa-regular fa-clock"></i> Segunda a sábado: 08h às 17h</p>
+            </div>
+    
+            <div class="sociais-footer">
+                <p>Redes Sociais</p>
+    
+                <a target="_blank" href="https://wa.me/5585999999999"><i class="fa-brands fa-whatsapp"></i></a>
+        
+                <a target="_blank" href="https://www.instagram.com/pauloh.moura"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="container"><hr></div>
+    </footer>
 </body>
 </html>

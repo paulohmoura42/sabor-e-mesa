@@ -7,7 +7,6 @@
 
 body {
     margin: 0%;
-    padding-top: 100px;
     font-family: "Playfair Display", serif;
     background-color: #F7F1E8;
 }
@@ -36,11 +35,6 @@ hr {
     background-color: #49372D;
 }
 
-#cardapio,
-#buffet {
-    scroll-margin-top: 110px;
-}
-
 .botao {
     background-color: #A64B35;
     color: #F7F1E8;
@@ -60,12 +54,9 @@ header {
     height: 100px;
     display: flex;
     justify-content: center;
-    position: fixed;
-    top: 0;
-    z-index: 100;
 }
 
-.posicao-header {
+.posicao {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -130,18 +121,22 @@ section {
 
 .hero {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     height: 500px;
+    gap: 20px;
 }
 
 aside {
-    width: 500px;
+    width: 600px;
+    padding: 0 30px;
 }
 
-.img-hero {
-    width: 36.25rem;
+.img-hero,
+.img-sobre {
+    width: 600px;
     height: 23.75rem;
+    border-radius: 10px;
 }
 
 .img-hero img {
@@ -149,6 +144,7 @@ aside {
     height: 100%;
     object-fit: cover;
     object-position: center bottom;
+    border-radius: 10px;
 }
 
 /* CARDÁPIOS */
@@ -279,3 +275,115 @@ aside {
     margin-top: 20px;
 }
 
+/* LOCALIZAÇÃO */
+
+.localizacao {
+    display: flex;
+    gap: 20px;
+}
+
+.map-localizacao {
+    width: 600px;
+    height: 350px;
+    border-radius: 10px;
+}
+
+.texto-localizacao {
+    width: 600px;
+    height: 350px;
+    border-radius: 10px;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #D5B89A;
+}
+
+.texto-localizacao h2 {
+    margin-bottom: 0;
+}
+
+/* SOBRE NÓS */
+
+.sobre-sabor {
+    display: flex;
+    align-items: center;
+    height: 400px;
+}
+
+.card-evento {
+    height: 200px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.card-evento img {
+    width: 100%;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.card-evento img:hover {
+    transform: scale(1.1);
+}
+
+/* Rotapé */
+
+footer {
+    height: 160px;
+    background-color: #49372D;
+    align-content: center;
+}
+
+.logo-footer {
+    width: 200px;
+}
+
+.navegacao p {
+    margin: 4px 0;
+    color: #F7F1E8;
+    font-size: 16px;
+}
+
+.navegacao ul {
+    margin: 0;
+    padding: 0;
+}
+
+.navegacao a {
+    font-size: 12px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.contatos-footer p {
+    color: #F7F1E8;
+    font-size: 12px;
+}
+
+.contatos-footer p:first-child {
+    font-size: 16px;
+}
+
+.sociais-footer {
+    width: 200px;
+}
+
+.sociais-footer p {
+    color: #F7F1E8;
+    font-size: 16px;
+}
+
+.sociais-footer i {
+    font-size: 20px;
+}
+
+.sociais-footer a:last-child {
+    padding-left: 10px;
+}
+
+footer hr {
+    border: none;
+    height: 1px;
+    background-color: #F7F1E8;
+    margin: 0;
+}
