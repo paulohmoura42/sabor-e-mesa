@@ -133,7 +133,8 @@ aside {
 }
 
 .img-hero,
-.img-sobre {
+.img-sobre,
+.img-buffet {
     width: 600px;
     height: 23.75rem;
     border-radius: 10px;
@@ -305,7 +306,8 @@ aside {
 
 /* SOBRE NÓS */
 
-.sobre-sabor {
+.sobre-sabor,
+.buffet-show {
     display: flex;
     align-items: center;
     height: 400px;
@@ -390,23 +392,27 @@ footer hr {
 
 /* CARDÁPIOS */
 
-.faixa-cardapio {
+.faixa-cardapio,
+.faixa-buffet {
     background-color: #D5B89A;
     height: 160px;
 }
 
-.faixa-cardapio > div {
+.faixa-cardapio > div,
+.faixa-buffet > div {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.faixa-cardapio > div p {
+.faixa-cardapio > div p,
+.faixa-buffet > div p {
     margin-top: 0;
 }
 
-section.faixa-cardapio {
+section.faixa-cardapio,
+section.faixa-buffet {
     margin-bottom: 40px;
 }
 
@@ -508,4 +514,60 @@ section.faixa-cardapio {
 .valor-prato {
     font-weight: bold;
     font-size: 22px;
+}
+
+/* BUFFET */
+
+.linha-buffet hr {
+    margin: 40px 0 10px;
+}
+
+.box-buffet h3 {
+    margin-top: 0;
+}
+
+.cards-buffet {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card-buffet,
+.card-buffet-servico {
+    background-color: #D5B89A;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.card-buffet img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.card-buffet p {
+    font-weight: 600;
+}
+
+.card-buffet-servico img {
+    width: 80px;
+    height:80px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.info-servico p {
+    margin: 0 0 8px;
+}
+
+.info-servico p:first-child {
+    font-weight: 600;
+}
+
+.card-buffet-servico:last-child {
+    margin-bottom: 40px;
 }
