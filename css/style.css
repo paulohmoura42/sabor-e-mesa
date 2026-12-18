@@ -11,6 +11,13 @@ body {
     background-color: #F7F1E8;
 }
 
+input,
+.cabecalho-mobile,
+.menu-mobile,
+.carrinho-mobile {
+    display: none;
+}
+
 .container {
     margin: 0 auto;
     width: 90%;
@@ -186,6 +193,7 @@ aside {
 }
 
 .texto {
+    width: 50%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -321,6 +329,7 @@ aside {
 
 .card-evento img {
     width: 100%;
+    height: 100%;
     object-fit: cover;
     transition: 0.3s ease;
 }
@@ -330,6 +339,10 @@ aside {
 }
 
 /* Rotapé */
+
+.footer-mobile {
+    display: none;
+}
 
 footer {
     height: 200px;
@@ -452,8 +465,7 @@ section.faixa-buffet {
 .card-cardapio {
     background-color: #D5B89A;
     border-radius: 12px;
-    height: 400px;
-    overflow: hidden;
+    height: 500px;
 }
 
 .img-prato {
@@ -485,6 +497,7 @@ section.faixa-buffet {
 
 .descricao-prato {
     margin: 2px;
+    height: 60px;
     font-size: 14px;
 }
 
@@ -495,7 +508,7 @@ section.faixa-buffet {
     padding: 8px 16px;
     border-radius: 12px;
     cursor: pointer;
-    font-size: 14px;
+    font-size: 12px;
     position: relative;
     top: 10px;
 }
@@ -505,7 +518,7 @@ section.faixa-buffet {
 }
 
 .info-prato div {
-    margin-top: 14px;
+    margin: 14px 0 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -570,4 +583,397 @@ section.faixa-buffet {
 
 .card-buffet-servico:last-child {
     margin-bottom: 40px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1052px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    .img-sobre,
+    .img-buffet {
+        max-width: 500px;
+        object-fit: cover;
+    }
+
+    .nome-prato {
+        font-size: 18px;
+    }
+
+    .botao {
+        padding: 10px 16px;
+    }
+
+    .card-cardapio {
+        height: 450px;
+    }
+
+    .info-prato span {
+        font-size: 10px;
+    }
+
+    .valor-prato {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1024px) {
+    
+    h1 {
+        font-size: 36px;
+    }
+    .nome-prato {
+        font-size: 16px;
+    }
+
+    .descricao-prato {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 980px) {
+    .botao {
+        font-size: 12px;
+    }
+
+    .card-cardapio {
+        height: 340px;
+    }
+
+    .img-prato {
+        height: 40%;
+    }
+
+    .nome-prato {
+        font-size: 14px;
+    }
+
+    .descricao-prato {
+        font-size: 12px;
+    }
+
+    .filtro-cardapio a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 920px) {
+    .logo img {
+        width: 200px;
+    }
+
+    .carrinho {
+        width: 200px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .botao {
+        font-size: 10px;
+    }
+
+    .img-sobre,
+    .img-buffet{
+        width: 400px;
+    }
+}
+
+@media (max-width:840px) {
+
+    .logo,
+    nav,
+    .carrinho {
+        display: none;
+    }
+
+    header div.container,
+    header div.posicao {
+        display: none;
+    }
+
+    .cabecalho-mobile {
+        width: 90%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+    }
+
+    .logo-mobile {
+        display: flex;
+        align-items: center;
+        width: 200px;
+    }
+
+    .menu-botao {
+        width: 42px;
+        height: 42px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        border: 1px solid #F7F1E8;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+
+    .menu-botao span {
+        width: 18px;
+        height: 2px;
+        margin: 0 auto;
+        background-color: #F7F1E8;
+        transition: 0.3s ease;
+    }
+
+    #menu-toggle:checked +
+    .cabecalho-mobile
+    .menu-botao span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    #menu-toggle:checked +
+    .cabecalho-mobile
+    .menu-botao span:nth-child(2) {
+        opacity: 0;
+    }
+
+    #menu-toggle:checked +
+    .cabecalho-mobile
+    .menu-botao span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg)
+    }
+
+    .menu-mobile {
+        width: 50%;
+        margin: 0 auto;
+        padding: 0 40px 30px;
+        position: absolute;
+        background-color: #49372D;
+        top: 100px;
+        left: 0;
+    }
+    
+    #menu-toggle:checked ~
+    .menu-mobile {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .menu-mobile ul {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .menu-mobile li {
+        width: 50%;
+    }
+
+    .menu-mobile li a {
+        display: block;
+    }
+
+    .carrinho-mobile {
+        display: flex;
+        border: 1px solid #F7F1E8;
+        padding: 6px 10px;
+        border-radius: 12px;
+        font-size: 14px;
+    }
+
+    .img-hero,
+    .img-sobre,
+    .img-buffet {
+        width: 400px;
+        height: 280px;
+    }
+
+    aside {
+        width: 400px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 10px;
+    }
+
+    .card {
+        height:200px;
+    }
+
+    .card-img {
+        height: 60%;
+    }
+
+    .map-localizacao {
+        width: 400px;
+        height: 250px;
+    }
+
+    .texto-localizacao {
+        width: 400px;
+        height: 250px;
+    }
+
+    .carrossel {
+        height: 200px;
+    }
+
+    section {
+        margin-bottom: 40px;
+    }
+
+    hr {
+        margin-bottom: 40px;
+    }
+
+    .hero {
+        height: 300px;
+        padding-top: 40px;
+    }
+
+    .card-evento {
+        height: 150px;
+    }
+
+    footer {
+        height: 200px;
+    }
+
+    footer div.posicao,
+    .linha-desktop {
+        display: none;
+    }
+
+    .footer-mobile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-lista {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .sociais-footer {
+        width: auto;
+    }
+
+    .faixa-cardapio,
+    .faixa-buffet {
+        height: 120px;
+    }
+
+    .cardapios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .img-prato {
+        height: 50%;
+    }
+
+    .descricao-prato {
+        height: 30px;
+    }
+}
+
+@media (max-width: 770px) {
+    h1 {
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 8px;
+    }
+
+    aside p {
+        font-size: 10px;
+    }
+
+    .img-hero,
+    .img-sobre,
+    .img-buffet {
+        width: 50%;
+        height: 100%;
+    }
+
+    aside {
+        width: 300px;
+        height: 200px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .texto P {
+        font-size: 12px;
+    }
+
+    .card-descricao p {
+        font-size: 14px;
+    }
+
+    .map-localizacao {
+        width: 50%;
+    }
+
+    .texto-localizacao {
+        width: 50%;
+    }
+
+    .descricao-prato {
+        height: 40px;
+    }
+
+    .buffet-show {
+        display: flex;
+        align-items: flex-start;
+        height: 200px;
+    }
+}
+
+@media (max-width: 580px) {
+    .carrinho-mobile {
+        font-size: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+        height: 50%;
+    }
+
+    .img-hero {
+        width: 80%;
+        height: 50%;
+    }
+
+    aside p {
+        font-size: 12px;
+    }
 }
