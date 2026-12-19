@@ -478,6 +478,7 @@ section.faixa-buffet {
     height: 100%;
     object-fit: cover;
     transition: 0.3s ease;
+    border-radius: 6px;
 }
 
 .card-cardapio img:hover {
@@ -777,7 +778,7 @@ section.faixa-buffet {
     }
 
     .menu-mobile li {
-        width: 50%;
+        width: 100%;
     }
 
     .menu-mobile li a {
@@ -956,6 +957,10 @@ section.faixa-buffet {
 
 @media (max-width: 576px) {
 
+    h1 {
+        font-size: 24px;
+    }
+
     h2 {
         font-size: 20px;
     }
@@ -984,7 +989,7 @@ section.faixa-buffet {
 
     .hero {
         flex-direction: column;
-        height: 400px;
+        height: 500px;
     }
 
     aside {
@@ -998,7 +1003,8 @@ section.faixa-buffet {
     }
 
     .img-hero,
-    .img-sobre {
+    .img-sobre,
+    .img-buffet {
         width: 100%;
         height: 50%;
     }
@@ -1024,9 +1030,6 @@ section.faixa-buffet {
 
     .texto h3 {
         margin-top: 0;
-    }
-
-    .texto-descricao {
     }
 
     .texto-descricao h2 {
@@ -1062,6 +1065,10 @@ section.faixa-buffet {
         justify-content: center;
     }
 
+    .card-descricao p {
+        font-size: 18px;
+    }
+
     .localizacao {
         width: 100%;
         height: 300px;
@@ -1079,7 +1086,8 @@ section.faixa-buffet {
         padding: 0 10px;
     }
 
-    .sobre-sabor {
+    .sobre-sabor,
+    .buffet-show {
         flex-direction: column;
     }
 
@@ -1100,4 +1108,47 @@ section.faixa-buffet {
         height: 300px;
     }
 
+    .filtro-cardapio ul {
+        gap: 10px;
+    }
+
+    .filtro-cardapio a {
+        font-size: 12px;
+    }
+
+    .cardapios {
+        grid-template-columns: 1fr;
+    }
+
+    .card-cardapio {
+        height: 400px;
+    }
+
+    .nome-prato {
+        font-size: 20px;
+    }
+
+    .descricao-prato {
+        font-size: 14px;
+    }
+
+    .buffet-show {
+        height: 400px;
+    }
+
+    .cards-buffet {
+        grid-template-columns: 1fr;
+    }
+
+    .card-buffet p {
+        font-size: 14px;
+    }
+
+    .info-servico p:first-child {
+        font-size: 14px;
+    }
+
+    .info-servico p:last-child {
+        font-size: 14px;
+    }
 }
