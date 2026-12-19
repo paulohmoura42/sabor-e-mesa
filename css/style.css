@@ -954,26 +954,139 @@ section.faixa-buffet {
     }
 }
 
-@media (max-width: 580px) {
+@media (max-width: 576px) {
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 14px;
+    }
+
+    .logo-mobile {
+        width: 160px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
     .carrinho-mobile {
         font-size: 10px;
     }
 
     .hero {
         flex-direction: column;
+        height: 400px;
     }
 
     aside {
         width: 100%;
         height: 50%;
-    }
-
-    .img-hero {
-        width: 80%;
-        height: 50%;
+        padding: 0;
     }
 
     aside p {
-        font-size: 12px;
+        font-size: 16px;
     }
+
+    .img-hero,
+    .img-sobre {
+        width: 100%;
+        height: 50%;
+    }
+
+    .carrossel {
+        height: 360px;
+    }
+
+    .slide {
+        flex-direction: column;
+    }
+
+    .slide img {
+        width: 100%;
+        height: 50%;
+    }
+
+    .texto {
+        width: 100%;
+        margin: 30px 0 0;
+        padding: 0 20px;
+    }
+
+    .texto h3 {
+        margin-top: 0;
+    }
+
+    .texto-descricao {
+    }
+
+    .texto-descricao h2 {
+        margin: 0;
+    }
+
+    .botao {
+        width: 50%;
+        height: 44px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        display: flex;
+        height: 160px;
+    }
+
+    .card-img {
+        width: 50%;
+        height: 100%;
+    }
+
+    .card-descricao {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .localizacao {
+        width: 100%;
+        height: 200px;
+    }
+
+    .map-localizacao {
+        width: 50%;
+        height: 100%;
+    }
+
+    .texto-localizacao {
+        width: 50%;
+        height: 100%;
+        padding: 0 10px;
+    }
+
+    .sobre-sabor {
+        flex-direction: column;
+    }
+
+    .sobre-sabor {
+        height: 500px;
+    }
+
+    .footer-lista {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    footer {
+        height: 300px;
+    }
+
 }
