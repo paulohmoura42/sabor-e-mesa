@@ -761,6 +761,7 @@ section.faixa-buffet {
         background-color: #49372D;
         top: 100px;
         left: 0;
+        border-radius: 0 0 6px 6px;
     }
     
     #menu-toggle:checked ~
@@ -975,7 +976,6 @@ section.faixa-buffet {
 
     .logo-mobile img {
         width: 100%;
-        /* border: 2px solid red; */
         margin: 0;
     }
 
