@@ -131,7 +131,7 @@ section {
     justify-content: center;
     align-items: center;
     height: 500px;
-    gap: 20px;
+    gap: 5px;
 }
 
 aside {
@@ -715,6 +715,11 @@ section.faixa-buffet {
         width: 200px;
     }
 
+    a.logo-mobile img {
+        width: 100%;
+        padding: 0;
+    }
+
     .menu-botao {
         width: 42px;
         height: 42px;
@@ -849,7 +854,7 @@ section.faixa-buffet {
 
     .hero {
         height: 300px;
-        padding-top: 40px;
+        padding-top: 10px;
     }
 
     .card-evento {
@@ -897,6 +902,10 @@ section.faixa-buffet {
 
     .descricao-prato {
         height: 30px;
+    }
+
+    .logo-footer-mobile img {
+        width: 200px;
     }
 }
 
@@ -1002,13 +1011,14 @@ section.faixa-buffet {
 
     .hero {
         flex-direction: column;
-        height: 580px;
+        min-height:  580px;
     }
 
     aside {
         width: 100%;
         height: 50%;
         padding: 0;
+
     }
 
     aside p {
