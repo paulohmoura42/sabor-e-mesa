@@ -909,6 +909,15 @@ section.faixa-buffet {
         font-size: 8px;
     }
 
+    a.logo-mobile {
+        width: 200px;
+    }
+
+    .logo-mobile img {
+        width: 100%;
+        margin: 0;
+    }
+
     aside p {
         font-size: 10px;
     }
@@ -953,6 +962,10 @@ section.faixa-buffet {
         display: flex;
         align-items: flex-start;
         height: 200px;
+    }
+
+    .logo-footer-mobile img {
+        width: 200px;
     }
 }
 
